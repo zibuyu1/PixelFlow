@@ -1,5 +1,5 @@
 export function applyGrain(imageData: ImageData, params: { intensity: number; seed?: number }): ImageData {
-  const { data, width, height } = imageData
+  const { data, width } = imageData
   const intensity = params.intensity
   const seed = params.seed || Math.random() * 1000
 

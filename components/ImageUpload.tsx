@@ -27,16 +27,16 @@ export default function ImageUpload() {
     reader.onload = function(e) {
       try {
         const img = new Image()
-        img.onload = function() {
+        img.onload = () => {
           try {
-            console.log('Image loaded:', this.width, 'x', this.height)
+            console.log('Image loaded:', img.width, 'x', img.height)
             
             // 检查图片尺寸（限制为4096x4096）
             const MAX_DIMENSION = 4096
-            if (this.width > MAX_DIMENSION || this.height > MAX_DIMENSION) {
+            if (img.width > MAX_DIMENSION || img.height > MAX_DIMENSION) {
               console.log('Image dimension exceeds limit, resizing...')
               
-              const { width, height } = limitImageSize(this.width, this.height, MAX_DIMENSION)
+              const { width, height } = limitImageSize(img.width, img.height, MAX_DIMENSION)
               console.log('Resized to:', width, 'x', height)
 
               const canvas = document.createElement('canvas')
@@ -44,13 +44,13 @@ export default function ImageUpload() {
               canvas.height = height
               const ctx = canvas.getContext('2d')
               if (ctx) {
-                ctx.drawImage(this, 0, 0, width, height)
+                ctx.drawImage(img, 0, 0, width, height)
 
                 const resizedImg = new Image()
-                resizedImg.onload = function() {
+                resizedImg.onload = () => {
                   try {
                     console.log('Resized image loaded')
-                    setOriginalImage(this)
+                    setOriginalImage(resizedImg)
                     console.log('Image uploaded successfully!')
                   } catch (error) {
                     console.error('Error in resizedImg onload:', error)
@@ -65,7 +65,7 @@ export default function ImageUpload() {
               }
             } else {
               // 直接使用原始图片
-              setOriginalImage(this)
+              setOriginalImage(img)
               console.log('Image uploaded successfully!')
             }
           } catch (error) {

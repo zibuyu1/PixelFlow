@@ -311,7 +311,7 @@ export default function LandingPage() {
               
               {/* 步骤 */}
               <div className="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">
-                {mintingSteps.map((step, index) => (
+                {mintingSteps.map((step) => (
                   <div key={step.step} className="flex flex-col items-center text-center">
                     <div className="w-16 h-16 rounded-full bg-gradient-to-br from-violet-500 to-cyan-500 flex items-center justify-center text-xl font-bold mb-4">
                       {step.step}

@@ -7,6 +7,12 @@ export interface FilterDefinition {
   defaultParams: {
     intensity: number
     seed?: number
+    saturation?: number
+    contrast?: number
+    shadows?: number
+    highlights?: number
+    temperature?: number
+    tint?: number
   }
   minIntensity: number
   maxIntensity: number

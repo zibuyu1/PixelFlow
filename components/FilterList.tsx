@@ -10,7 +10,6 @@ import {
   DragEndEvent,
 } from '@dnd-kit/core'
 import {
-  arrayMove,
   SortableContext,
   sortableKeyboardCoordinates,
   verticalListSortingStrategy,
@@ -20,7 +19,9 @@ import { CSS } from '@dnd-kit/utilities'
 import { useEditorStore } from '@/store/editor'
 import { filterDefinitions } from '@/lib/filters'
 
-function SortableFilter({ filter, index }: { filter: any; index: number }) {
+import { Filter } from '@/types'
+
+function SortableFilter({ filter }: { filter: Filter }) {
   const { attributes, listeners, setNodeRef, transform, transition } = useSortable({
     id: filter.id,
   })
@@ -156,11 +157,11 @@ function SortableFilter({ filter, index }: { filter: any; index: number }) {
                     <label className="text-gray-300 text-xs md:text-sm font-medium">{param.name}</label>
                     <span className="text-cyan-400 text-xs md:text-sm font-mono">
                       {typeof filter.params[param.key] === 'number' 
-                        ? (filter.params[param.key] % 1 === 0 
-                            ? filter.params[param.key].toFixed(0) 
-                            : (filter.params[param.key] * 10 % 1 === 0 
-                                ? filter.params[param.key].toFixed(1) 
-                                : filter.params[param.key].toFixed(2)
+                        ? (filter.params[param.key]! % 1 === 0 
+                            ? filter.params[param.key]!.toFixed(0) 
+                            : (filter.params[param.key]! * 10 % 1 === 0 
+                                ? filter.params[param.key]!.toFixed(1) 
+                                : filter.params[param.key]!.toFixed(2)
                               )
                           ) 
                         : 0
@@ -172,9 +173,7 @@ function SortableFilter({ filter, index }: { filter: any; index: number }) {
                       <div className="w-full h-2 bg-gray-700 rounded-full overflow-hidden">
                         <div 
                           className="h-full bg-gradient-to-r from-violet-500 to-cyan-500 rounded-full"
-                          style={{ 
-                            width: `${((filter.params[param.key] || 0) - param.min) / (param.max - param.min) * 100}%` 
-                          }}
+                          style={{ width: `${((filter.params[param.key] || 0) - param.min) / (param.max - param.min) * 100}%` }}
                         ></div>
                       </div>
                     </div>
@@ -248,8 +247,8 @@ export default function FilterList() {
           strategy={verticalListSortingStrategy}
         >
           <div className="space-y-2.5 md:space-y-3">
-            {filters.map((filter, index) => (
-              <SortableFilter key={filter.id} filter={filter} index={index} />
+            {filters.map((filter) => (
+              <SortableFilter key={filter.id} filter={filter} />
             ))}
           </div>
         </SortableContext>

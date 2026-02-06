@@ -48,7 +48,7 @@ export default function ExportButton() {
       const { applyOilPaint } = await import('@/lib/renderer/filters/oilPaint')
       const { applyCrease } = await import('@/lib/renderer/filters/crease')
 
-      const filterHandlers: any = {
+      const filterHandlers: Record<string, (imageData: ImageData, params: { intensity: number; seed?: number; saturation?: number; contrast?: number; shadows?: number; highlights?: number; temperature?: number; tint?: number }) => ImageData> = {
         sepia: applySepia,
         grain: applyGrain,
         vignette: applyVignette,

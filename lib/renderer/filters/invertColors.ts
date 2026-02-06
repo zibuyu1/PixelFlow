@@ -15,10 +15,10 @@ export function applyInvertColors(imageData: ImageData, params: { intensity: num
       const invertedG = 255 - g
       const invertedB = 255 - b
 
-      // 直接应用反转颜色
-      newData[index] = invertedR
-      newData[index + 1] = invertedG
-      newData[index + 2] = invertedB
+      // 使用intensity控制反转效果强度
+      newData[index] = r + (invertedR - r) * intensity
+      newData[index + 1] = g + (invertedG - g) * intensity
+      newData[index + 2] = b + (invertedB - b) * intensity
       newData[index + 3] = data[index + 3] // 保持透明度
     }
   }

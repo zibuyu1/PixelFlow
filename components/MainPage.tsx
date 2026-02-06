@@ -188,7 +188,7 @@ export default function MainPage() {
           <div className="text-center mb-12 md:mb-16">
             <h2 className="text-2xl md:text-3xl font-bold mb-3 md:mb-4">AI Creative Tools</h2>
             <p className="text-sm md:text-gray-300 max-w-2xl mx-auto">
-              Unlock AI's powerful creativity and generate stunning artistic effects with one click
+              Unlock AI&apos;s powerful creativity and generate stunning artistic effects with one click
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
@@ -281,7 +281,7 @@ export default function MainPage() {
             <div className="bg-gray-850/50 backdrop-blur-sm rounded-xl p-5 md:p-6 border border-gray-700 hover:border-violet-500 transition-all transform hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-900/20">
               <div className="text-yellow-400 text-xl md:text-2xl mb-3 md:mb-4">⭐⭐⭐⭐⭐</div>
               <p className="text-sm md:text-gray-300 mb-5 md:mb-6">
-                "PixelFlow's filter effects are excellent, especially the vintage style filters that instantly give my photos a cinematic feel. The interface is simple and intuitive, making it my go-to tool for daily photo editing."
+                &quot;PixelFlow&apos;s filter effects are excellent, especially the vintage style filters that instantly give my photos a cinematic feel. The interface is simple and intuitive, making it my go-to tool for daily photo editing.&quot;
               </p>
               <div className="flex items-center gap-2 md:gap-3">
                 <div className="w-8 h-8 md:w-10 md:h-10 bg-gradient-to-br from-violet-500 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-xs md:text-sm">
@@ -296,7 +296,7 @@ export default function MainPage() {
             <div className="bg-gray-850/50 backdrop-blur-sm rounded-xl p-5 md:p-6 border border-gray-700 hover:border-violet-500 transition-all transform hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-900/20">
               <div className="text-yellow-400 text-xl md:text-2xl mb-3 md:mb-4">⭐⭐⭐⭐⭐</div>
               <p className="text-sm md:text-gray-300 mb-5 md:mb-6">
-                "As a designer, I often need to quickly process image effects. PixelFlow's real-time preview feature is very practical, allowing me to immediately see the adjusted effects and greatly improving my work efficiency."
+                &quot;As a designer, I often need to quickly process image effects. PixelFlow&apos;s real-time preview feature is very practical, allowing me to immediately see the adjusted effects and greatly improving my work efficiency.&quot;
               </p>
               <div className="flex items-center gap-2 md:gap-3">
                 <div className="w-8 h-8 md:w-10 md:h-10 bg-gradient-to-br from-violet-500 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-xs md:text-sm">
@@ -311,7 +311,7 @@ export default function MainPage() {
             <div className="bg-gray-850/50 backdrop-blur-sm rounded-xl p-5 md:p-6 border border-gray-700 hover:border-violet-500 transition-all transform hover:-translate-y-1 hover:shadow-lg hover:shadow-violet-900/20">
               <div className="text-yellow-400 text-xl md:text-2xl mb-3 md:mb-4">⭐⭐⭐⭐⭐</div>
               <p className="text-sm md:text-gray-300 mb-5 md:mb-6">
-                "The AI tools section is truly amazing, especially the Ghibli style generator that turns my photos into animated movie styles. The export quality is also very high, fully meeting my needs."
+                &quot;The AI tools section is truly amazing, especially the Ghibli style generator that turns my photos into animated movie styles. The export quality is also very high, fully meeting my needs.&quot;
               </p>
               <div className="flex items-center gap-2 md:gap-3">
                 <div className="w-8 h-8 md:w-10 md:h-10 bg-gradient-to-br from-violet-500 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-xs md:text-sm">
@@ -358,7 +358,7 @@ export default function MainPage() {
             <div className="bg-gray-850 rounded-xl p-5 md:p-6 border border-gray-700">
               <h3 className="text-lg md:text-xl font-semibold mb-2 md:mb-3 text-white">Do AI tools require payment?</h3>
               <p className="text-sm md:text-gray-300">
-                All basic editing features and core AI tools in PixelFlow are completely free! Some advanced AI features may require a subscription, but our free version is sufficient for most users' creative needs.
+                All basic editing features and core AI tools in PixelFlow are completely free! Some advanced AI features may require a subscription, but our free version is sufficient for most users&apos; creative needs.
               </p>
             </div>
           </div>

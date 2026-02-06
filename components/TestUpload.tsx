@@ -16,7 +16,7 @@ export default function TestUpload() {
         const reader = new FileReader()
         reader.onload = (e) => {
           try {
-            const img = new Image()
+            const img = document.createElement('img')
             img.onload = () => {
               try {
                 console.log('Image loaded:', img.width, 'x', img.height)
@@ -76,7 +76,7 @@ export default function TestUpload() {
         className="hidden"
       />
       <div className="mt-4">
-        <img id="test-image" className="max-w-full max-h-64" />
+        <img id="test-image" className="max-w-full max-h-64" alt="Test upload preview" />
       </div>
     </div>
   )

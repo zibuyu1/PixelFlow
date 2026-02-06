@@ -2,13 +2,14 @@
 
 import { useEditorStore } from '@/store/editor'
 import { presets } from '@/lib/presets'
+import { Preset } from '@/types'
 
 export default function PresetSelector() {
   const applyPreset = useEditorStore((state) => state.applyPreset)
   const resetFilters = useEditorStore((state) => state.resetFilters)
   const currentPresetId = useEditorStore((state) => state.currentPresetId)
 
-  const handleApplyPreset = (preset: any) => {
+  const handleApplyPreset = (preset: Preset) => {
     if (currentPresetId === preset.id) {
       // 如果点击的是当前选中的预设，则重置滤镜（取消选中）
       resetFilters()

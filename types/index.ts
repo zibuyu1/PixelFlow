@@ -7,6 +7,7 @@ export interface FilterParams {
   highlights?: number
   temperature?: number
   tint?: number
+  [key: string]: number | undefined
 }
 
 export interface Filter {

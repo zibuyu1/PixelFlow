@@ -22,9 +22,9 @@ export function applyWhiten(imageData: ImageData, params: { intensity: number })
         const whitenFactor = intensity
         const lightenAmount = 50 * whitenFactor
 
-        let newR = r + lightenAmount
-        let newG = g + lightenAmount * 0.8
-        let newB = b + lightenAmount * 0.6
+        const newR = r + lightenAmount
+        const newG = g + lightenAmount * 0.8
+        const newB = b + lightenAmount * 0.6
 
         // 限制值范围
         newData[index] = Math.max(0, Math.min(255, newR))

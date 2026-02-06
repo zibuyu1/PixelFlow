@@ -1,4 +1,4 @@
-import { Filter, FilterType } from '@/types'
+import { Filter, FilterType, FilterParams } from '@/types'
 import { applySepia } from './filters/sepia'
 import { applyGrain } from './filters/grain'
 import { applyVignette } from './filters/vignette'
@@ -30,7 +30,7 @@ import { applyRain } from './filters/rain'
 import { applyNight } from './filters/night'
 import { applyInvertColors } from './filters/invertColors'
 
-const filterHandlers: Record<FilterType, (imageData: ImageData, params: any) => ImageData> = {
+const filterHandlers: Record<FilterType, (imageData: ImageData, params: FilterParams) => ImageData> = {
   sepia: applySepia,
   grain: applyGrain,
   vignette: applyVignette,
