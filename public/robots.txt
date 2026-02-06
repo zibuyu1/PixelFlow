@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.pixelflow.com/sitemap.xml
+
+# 禁止爬取的目录
+Disallow: /api/
+Disallow: /_next/
+Disallow: /node_modules/

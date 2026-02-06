@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "name": "original1.webp",
+      "originalImage": "example1.webp",
+      "filter": "Black & White",
+      "prompt": "old vintage photo of a classic car, sepia tone, warm lighting"
+    },
+    {
+      "name": "original2.webp",
+      "originalImage": "example2.webp",
+      "filter": "RGB Split",
+      "prompt": "film photography with grain texture, nostalgic portrait"
+    },
+    {
+      "name": "original4.webp",
+      "originalImage": "example4.webp",
+      "filter": "Film Grain",
+      "prompt": "portrait photo with dark vignette border"
+    },
+    {
+      "name": "original3.webp",
+      "originalImage": "example3.webp",
+      "filter": "Neon Glow",
+      "prompt": "portrait photo with dark vignette border"
+    }
+  ]
+}
